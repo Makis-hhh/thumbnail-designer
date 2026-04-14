@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViralTube AI | Ultra-HD YouTube Thumbnail Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <nav>
+        <div class="logo">VIRAL<span>TUBE</span> AI</div>
+        <div class="nav-links">
+            <a href="#">Showcase</a>
+            <a href="#">Pricing</a>
+            <button class="btn-primary-sm">Login</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1 class="glitch-text" data-text="Viral Thumbnails in Seconds">Viral Thumbnails in Seconds</h1>
+            <p class="subtitle">Proprietary AI designed to stop the scroll and explode your CTR. Optimized for curiosity, shock, and cinematic intensity.</p>
+        </section>
+
+        <section class="generator-container">
+            <div class="glass-card main-ui">
+                <div class="input-group">
+                    <label for="headline">Thumbnail Headline</label>
+                    <input type="text" id="headline" placeholder="e.g., I BUILT A CITY IN 24 HOURS" maxlength="50">
+                    <p class="input-hint">We'll automatically optimize this into 2-5 high-impact words.</p>
+                </div>
+
+                <div class="upload-area" id="drop-zone">
+                    <div class="upload-content">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+                        </svg>
+                        <p>Drag & drop your main subject image</p>
+                        <span>(PNG, JPG - Max 10MB)</span>
+                        <input type="file" id="file-input" hidden accept="image/*">
+                        <button class="btn-secondary" onclick="document.getElementById('file-input').click()">Browse Files</button>
+                    </div>
+                </div>
+
+                <div class="settings-grid">
+                    <div class="setting">
+                        <label>Vibe & Style</label>
+                        <select id="style">
+                            <option value="cinematic">Cinematic Drama</option>
+                            <option value="mrbeast">High-Contrast Viral</option>
+                            <option value="minimal">Minimal Sleek</option>
+                            <option value="gaming">Gaming Neon</option>
+                        </select>
+                    </div>
+                    <div class="setting">
+                        <label>Intensity</label>
+                        <input type="range" min="1" max="100" value="85">
+                    </div>
+                </div>
+
+                <button class="btn-generate" id="generate-btn">
+                    <span class="btn-text">GENERATE VIRAL THUMBNAIL</span>
+                    <div class="shimmer"></div>
+                </button>
+            </div>
+
+            <div class="preview-panel">
+                <div class="preview-header">
+                    <h3>Live Preview</h3>
+                    <div class="status-badge">Ready</div>
+                </div>
+                <div class="preview-display" id="preview-display">
+                    <div class="placeholder-msg">
+                        <p>Upload an image to see the magic happen</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ViralTube AI by Antigravity. High-performance design.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
